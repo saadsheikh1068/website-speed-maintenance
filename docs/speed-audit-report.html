@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Sample Website Speed Audit</title>
+<style>@page{size:A4;margin:18mm}body{font-family:Arial,Helvetica,sans-serif;color:#22314A;line-height:1.6}
+h1{color:#0B1F3A;font-size:30px;margin:0}h2{color:#0B1F3A;border-bottom:3px solid #C9A227;padding-bottom:6px;margin-top:34px}
+.kicker{color:#C9A227;letter-spacing:3px;font-weight:bold;font-size:12px}.note{background:#FFF7E0;border-left:5px solid #C9A227;padding:14px 18px}
+table{width:100%;border-collapse:collapse;margin:14px 0}th{background:#0B1F3A;color:#fff;text-align:left;padding:10px}td{border-bottom:1px solid #DCE3EE;padding:10px}
+.bad{color:#B3261E;font-weight:bold}.mid{color:#9A6B00;font-weight:bold}
+.pagebreak{page-break-before:always}li{margin:6px 0}</style></head><body>
+<div class="kicker">SAAD SOLUTIONS &middot; SAMPLE / CONCEPT REPORT</div>
+<h1>Website Speed Audit — Harbor &amp; Pine Furniture (Fictional)</h1>
+<p class="note"><strong>Honest labelling:</strong> Harbor &amp; Pine Furniture is a fictional business and every metric in this report is an
+invented, illustrative example showing the format of a real audit. Nothing here is a measured result for a real website, and no
+performance score is guaranteed for any live project. A real audit measures your actual pages on mobile and desktop before recommending changes.</p>
+<h2>Executive summary (illustrative)</h2>
+<p>In this example, the homepage is slowed mainly by oversized product photos, a heavy hero image, and too many plugins loading
+scripts on every page. The fixes are ordinary and low-risk: compress and resize images, enable caching, defer non-essential scripts,
+and remove plugins that duplicate each other. The illustrative before/after board in the portfolio shows the kind of change such a pass
+targets; your real numbers depend on your hosting, theme and content.</p>
+<h2>Core Web Vitals, in plain English</h2>
+<table><tr><th>Metric</th><th>What it means</th><th>Good</th><th>Sample value</th></tr>
+<tr><td><strong>LCP</strong> — Largest Contentful Paint</td><td>How fast the main content appears</td><td>Under 2.5s</td><td class="bad">4.8s</td></tr>
+<tr><td><strong>INP</strong> — Interaction to Next Paint</td><td>How fast the page reacts to taps and clicks</td><td>Under 200ms</td><td class="mid">310ms</td></tr>
+<tr><td><strong>CLS</strong> — Cumulative Layout Shift</td><td>How much the layout jumps while loading</td><td>Under 0.1</td><td class="mid">0.18</td></tr></table>
+<h2>Sample findings</h2>
+<table><tr><th>Finding (illustrative)</th><th>Impact</th><th>Recommended fix</th></tr>
+<tr><td>Hero image is 2.4 MB, served at full size to phones</td><td class="bad">High</td><td>Resize, compress, serve modern format, preload</td></tr>
+<tr><td>42 product photos have no width/height set</td><td class="mid">Medium</td><td>Set dimensions to stop layout shift (CLS)</td></tr>
+<tr><td>18 plugins load scripts on every page</td><td class="bad">High</td><td>Audit, remove duplicates, load only where needed</td></tr>
+<tr><td>No page caching; every visit rebuilds the page</td><td class="bad">High</td><td>Enable caching plugin or host-level cache</td></tr>
+<tr><td>Fonts load from three external sources</td><td class="mid">Medium</td><td>Self-host two weights, use font-display: swap</td></tr>
+<tr><td>Database holds 9,000 expired transients</td><td class="mid">Medium</td><td>Scheduled clean-up in the maintenance plan</td></tr></table>
+<div class="pagebreak"></div>
+<h2>Prioritised action plan</h2>
+<ol><li><strong>Quick wins (day 1):</strong> image compression, caching on, lazy-load below-the-fold photos.</li>
+<li><strong>Script diet (week 1):</strong> plugin audit, defer non-essential JavaScript, trim font weights.</li>
+<li><strong>Stability pass:</strong> image dimensions, reserved banner space, test on a mid-range phone.</li>
+<li><strong>Re-measure:</strong> same pages, same tools, before/after compared honestly — including anything that did not improve.</li></ol>
+<h2>What this sample does not promise</h2>
+<ul><li>No guaranteed score, ranking or sales outcome — speed is one factor among many.</li>
+<li>Illustrative numbers only; a live audit starts from your real measurements.</li>
+<li>Hosting limits can cap gains; if so, that is reported plainly with options.</li></ul>
+<h2>Monthly maintenance (summary)</h2>
+<p>Weekly verified backups and uptime checks; monthly updates on a staging copy first, speed re-check, broken-link sweep and a short
+plain-English report; quarterly database clean-up, plugin audit and a backup-restore test. Full detail is in the maintenance plan document.</p>
+<p style="margin-top:40px;color:#66788F">Sample / concept report by Saad Solutions — hire via Guru: https://www.guru.com/freelancers/saad-solutions</p>
+</body></html>
